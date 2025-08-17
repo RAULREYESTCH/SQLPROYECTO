@@ -1,0 +1,11 @@
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.csproj.AssemblyReference.cache
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.Presentacion.frmConectar.resources
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.Properties.Resources.resources
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.csproj.GenerateResource.cache
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\bin\Debug\pjGestionEmpleados.exe.config
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\bin\Debug\pjGestionEmpleados.exe
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\bin\Debug\pjGestionEmpleados.pdb
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.exe
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.pdb
+C:\Users\usuario\Documents\Visual Studio 2022\Proyecto\SQL_GestionEmpleados\pjGestionEmpleados\obj\Debug\pjGestionEmpleados.Presentacion.frmEmpleados.resources
